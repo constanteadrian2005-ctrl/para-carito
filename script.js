@@ -19,6 +19,11 @@ document.getElementById("abrirRegalo").addEventListener("click", function () {
     musica.style.transform = "translateX(-50%)";
     musica.style.width = "min(320px, 90vw)";
     musica.style.height = "180px";
+    musica.style.left = "auto";
+musica.style.right = "10px";
+musica.style.transform = "none";
+musica.style.width = "180px";
+musica.style.height = "101px";
     musica.style.border = "0";
     musica.style.borderRadius = "16px";
     musica.style.zIndex = "9999";
