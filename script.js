@@ -11,16 +11,18 @@ document.getElementById("abrirRegalo").addEventListener("click", function () {
     // MÚSICA DE FONDO
     // ==========================================
 
-        const musica = document.createElement("iframe");
+           const musica = document.createElement("iframe");
     musica.allow = "autoplay; encrypted-media";
     musica.style.position = "fixed";
-    musica.style.bottom = "0";
-    musica.style.right = "0";
-    musica.style.width = "2px";
-    musica.style.height = "2px";
-    musica.style.opacity = "0.01";
+    musica.style.bottom = "16px";
+    musica.style.left = "50%";
+    musica.style.transform = "translateX(-50%)";
+    musica.style.width = "min(320px, 90vw)";
+    musica.style.height = "180px";
     musica.style.border = "0";
-    musica.style.pointerEvents = "none";
+    musica.style.borderRadius = "16px";
+    musica.style.zIndex = "9999";
+    musica.style.boxShadow = "0 8px 30px rgba(0,0,0,0.5)";
     document.body.appendChild(musica);
     musica.src = "https://www.youtube.com/embed/4p6Y-SH68wI?autoplay=1&loop=1&playlist=4p6Y-SH68wI&playsinline=1";
 
