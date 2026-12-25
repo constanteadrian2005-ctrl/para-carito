@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+    background: radial-gradient(circle at center, #35131f, #10090f 75%);
+    color: #fff;
+    overflow: hidden;
+}
+
+.portada {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.contenido {
+    max-width: 650px;
+    animation: aparecer 2s ease;
+}
+
+.estrella {
+    display: block;
+    color: #e8c77b;
+    font-size: 55px;
+    margin-bottom: 20px;
+    animation: brillar 2s infinite alternate;
+}
+
+.subtitulo {
+    color: #d9b879;
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(65px, 12vw, 110px);
+    font-weight: normal;
+    color: #f4d9a0;
+    text-shadow: 0 0 25px #bd825b;
+    margin-bottom: 25px;
+}
+
+.mensaje {
+    color: #e9dce0;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+button {
+    padding: 16px 35px;
+    border: 1px solid #d9b879;
+    border-radius: 40px;
+    background: transparent;
+    color: #f4d9a0;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover {
+    background: #d9b879;
+    color: #1a0c12;
+    box-shadow: 0 0 30px #d9b879;
+    transform: scale(1.05);
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes brillar {
+    from {
+        text-shadow: 0 0 5px #e8c77b;
+    }
+    to {
+        text-shadow: 0 0 30px #e8c77b;
+    }
+}
+
+@media (max-width: 600px) {
+    .subtitulo {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .mensaje {
+        font-size: 13px;
+    }
+}
