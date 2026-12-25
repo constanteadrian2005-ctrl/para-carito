@@ -8,29 +8,22 @@ document.getElementById("abrirRegalo").addEventListener("click", function () {
     document.querySelector(".portada").style.display = "none";
 
     // ==========================================
-    // MÚSICA DE FONDO
+    // MÚSICA DE FONDO (SOLO AUDIO, SIN VIDEO)
     // ==========================================
 
-           const musica = document.createElement("iframe");
+    const musica = document.createElement("iframe");
     musica.allow = "autoplay; encrypted-media";
     musica.style.position = "fixed";
-    musica.style.bottom = "16px";
-    musica.style.left = "50%";
-    musica.style.transform = "translateX(-50%)";
-    musica.style.width = "min(320px, 90vw)";
-    musica.style.height = "180px";
-    musica.style.left = "auto";
-musica.style.right = "10px";
-musica.style.transform = "none";
-musica.style.width = "1px";
-musica.style.height = "1px";
+    musica.style.bottom = "0";
+    musica.style.right = "0";
+    musica.style.width = "1px";
+    musica.style.height = "1px";
     musica.style.opacity = "0";
+    musica.style.pointerEvents = "none";
     musica.style.border = "0";
-    musica.style.borderRadius = "16px";
-    musica.style.zIndex = "9999";
-    musica.style.boxShadow = "0 8px 30px rgba(0,0,0,0.5)";
+    musica.style.zIndex = "-1";
     document.body.appendChild(musica);
-    musica.src = "https://www.youtube.com/embed/4p6Y-SH68wI?autoplay=1&loop=1&playlist=4p6Y-SH68wI&playsinline=1";
+    musica.src = "https://www.youtube.com/embed/4p6Y-SH68wI?autoplay=1&loop=1&playlist=4p6Y-SH68wI&playsinline=1&controls=0";
 
     // ==========================================
     // CREAR GALERÍA
